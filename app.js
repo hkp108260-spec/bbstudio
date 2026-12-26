@@ -77,6 +77,7 @@
       'b.palm.t1': '손금·관상',
       'b.palm.t2': '사진 저장 0',
       'b.palm.t3': '결과 카드',
+      'b.palm.openAria': '별별손금 열기 (새 창)',
 
       'b.counsel.name': '별별고민상담소',
       'b.counsel.desc': '위로·휴식, 대화형 상담, 심층 리포트 — 마음을 내려놓는 이야기 공간.',
@@ -185,7 +186,7 @@
 
       'brands.eyebrow': 'BRANDS',
       'brands.title': 'Four stars, one studio',
-      'brands.sub': 'Four services, each reading the day from its own place — the first two are open now, and the next two are on their way.',
+      'brands.sub': 'Four services, each reading the day from its own place — three are open now, and the last one is on its way.',
 
       'badge.live': 'Live · Preview',
       'badge.soon': 'Coming soon',
@@ -215,6 +216,7 @@
       'b.palm.t1': 'Palm & face',
       'b.palm.t2': 'Zero photo storage',
       'b.palm.t3': 'Share cards',
+      'b.palm.openAria': 'Open Byeolbyeol Palm (new tab)',
 
       'b.counsel.name': 'Byeolbyeol Counseling',
       'b.counsel.desc': 'Comfort and rest, conversational counseling, and in-depth reports — a quiet place to set your mind down.',
