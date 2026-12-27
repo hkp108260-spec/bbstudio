@@ -42,8 +42,8 @@
       'facts.l2': '한·영·일·중 지원',
       'facts.v3': '990원~',
       'facts.l3': '가볍고 투명한 가격',
-      'facts.v4': '0',
-      'facts.l4': '손금 사진 서버 저장',
+      'facts.v4': '저장 안 함',
+      'facts.l4': '손금 사진 분석 후 바로 삭제',
 
       'brands.eyebrow': 'BRANDS · 브랜드',
       'brands.title': '네 가지 별, 하나의 스튜디오',
@@ -73,9 +73,9 @@
       'b.tarot.openAria': '별별타로 열기 (새 창)',
 
       'b.palm.name': '별별손금',
-      'b.palm.desc': '사진 저장 0 원칙의 손금·관상 풀이 앱. 사진은 분석 직후 바로 사라져요.',
-      'b.palm.t1': '손금·관상',
-      'b.palm.t2': '사진 저장 0',
+      'b.palm.desc': '손금 사진 저장 안 함 원칙의 정밀 손금 풀이 앱. 사진은 분석 후 바로 삭제돼요.',
+      'b.palm.t1': '정밀 손금 · 4선 심층',
+      'b.palm.t2': '사진 저장 안 함',
       'b.palm.t3': '결과 카드',
       'b.palm.openAria': '별별손금 열기 (새 창)',
 
@@ -95,8 +95,8 @@
       'v1.c2': '가+ 큰 글씨',
 
       'v2.title': '안심 보안·프라이버시',
-      'v2.desc': '손금 사진 서버 저장 0 원칙. 엄격한 웹 보안 정책과 투명한 약관으로 안심하고 이용할 수 있습니다.',
-      'v2.c1': '사진 저장 0',
+      'v2.desc': '손금 사진 저장 안 함 원칙. 엄격한 웹 보안 정책과 투명한 약관으로 안심하고 이용할 수 있습니다.',
+      'v2.c1': '사진 저장 안 함',
       'v2.c2': '엄격한 웹 보안 정책',
       'v2.c3': '투명한 약관',
 
@@ -181,8 +181,8 @@
       'facts.l2': 'KO · EN · JA · ZH',
       'facts.v3': '₩990~',
       'facts.l3': 'Fair, transparent pricing',
-      'facts.v4': '0',
-      'facts.l4': 'Palm photos stored',
+      'facts.v4': 'Not stored',
+      'facts.l4': 'Palm photos deleted after reading',
 
       'brands.eyebrow': 'BRANDS',
       'brands.title': 'Four stars, one studio',
@@ -212,9 +212,9 @@
       'b.tarot.openAria': 'Open Byeolbyeol Tarot (new tab)',
 
       'b.palm.name': 'Byeolbyeol Palm',
-      'b.palm.desc': 'A palm and face reading app built on zero photo storage — your photo is gone right after the reading.',
-      'b.palm.t1': 'Palm & face',
-      'b.palm.t2': 'Zero photo storage',
+      'b.palm.desc': 'A precise palm reading app built on a no-photo-storage rule — your photo is deleted right after the reading.',
+      'b.palm.t1': 'Detailed palm · 4-line deep read',
+      'b.palm.t2': 'No photos stored',
       'b.palm.t3': 'Share cards',
       'b.palm.openAria': 'Open Byeolbyeol Palm (new tab)',
 
@@ -234,8 +234,8 @@
       'v1.c2': 'Larger text mode',
 
       'v2.title': 'Privacy you can trust',
-      'v2.desc': 'Zero palm photos stored on our servers. Strict web security policies and clear terms keep every visit safe.',
-      'v2.c1': 'Zero photo storage',
+      'v2.desc': 'No palm photos stored. Strict web security policies and clear terms keep every visit safe.',
+      'v2.c1': 'No photos stored',
       'v2.c2': 'Strict web security',
       'v2.c3': 'Clear terms',
 
