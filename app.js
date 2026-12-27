@@ -123,7 +123,7 @@
 
       'contact.eyebrow': 'CONTACT · 문의',
       'contact.title': '궁금한 점이 있으신가요?',
-      'contact.lead': '서비스 이용, 제휴, 제안 등 어떤 이야기든 편하게 메일 주세요.',
+      'contact.lead': '서비스 이용, 광고·제휴, 협업 제안 등 어떤 이야기든 편하게 메일 주세요.',
       'contact.copyAria': '메일 주소 복사',
       'contact.copy': '주소 복사',
       'contact.mail': '메일 보내기',
@@ -259,7 +259,7 @@
 
       'contact.eyebrow': 'CONTACT',
       'contact.title': 'Have a question?',
-      'contact.lead': 'Questions about our services, partnerships, or ideas? Send us a note anytime.',
+      'contact.lead': 'Questions about our services, advertising, partnerships, or collaborations — feel free to email us anytime.',
       'contact.copyAria': 'Copy email address',
       'contact.copy': 'Copy address',
       'contact.mail': 'Send email',
