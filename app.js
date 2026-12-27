@@ -49,9 +49,6 @@
       'brands.title': '네 가지 별, 하나의 스튜디오',
       'brands.sub': '각자의 자리에서 오늘을 읽는 네 가지 서비스. 지금 만나볼 수 있는 것부터 차례로 준비하고 있습니다.',
 
-      'badge.live': '라이브 · 미리보기',
-      'badge.soon': '오픈 준비 중',
-
       'b.open': '바로 가기',
       'b.soonUrl': '오픈 때 주소를 공개해요',
       'b.soonBtn': '오픈 준비 중',
@@ -187,9 +184,6 @@
       'brands.eyebrow': 'BRANDS',
       'brands.title': 'Four stars, one studio',
       'brands.sub': 'Four services, each reading the day from its own place — three are open now, and the last one is on its way.',
-
-      'badge.live': 'Live · Preview',
-      'badge.soon': 'Coming soon',
 
       'b.open': 'Visit site',
       'b.soonUrl': 'Address shared at launch',
