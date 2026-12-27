@@ -95,8 +95,8 @@
       'v1.c2': '가+ 큰 글씨',
 
       'v2.title': '안심 보안·프라이버시',
-      'v2.desc': '손금 사진 저장 안 함 원칙. 엄격한 웹 보안 정책과 투명한 약관으로 안심하고 이용할 수 있습니다.',
-      'v2.c1': '사진 저장 안 함',
+      'v2.desc': '손금 사진은 분석 후 바로 삭제합니다. 엄격한 웹 보안 정책과 투명한 약관으로 안심하고 이용할 수 있습니다.',
+      'v2.c1': '분석 후 바로 삭제',
       'v2.c2': '엄격한 웹 보안 정책',
       'v2.c3': '투명한 약관',
 
@@ -234,8 +234,8 @@
       'v1.c2': 'Larger text mode',
 
       'v2.title': 'Privacy you can trust',
-      'v2.desc': 'No palm photos stored. Strict web security policies and clear terms keep every visit safe.',
-      'v2.c1': 'No photos stored',
+      'v2.desc': 'Palm photos are deleted immediately after analysis. Strict web security and transparent terms keep you protected.',
+      'v2.c1': 'Deleted after analysis',
       'v2.c2': 'Strict web security',
       'v2.c3': 'Clear terms',
 
