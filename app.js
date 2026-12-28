@@ -148,6 +148,7 @@
       'footer.tel': '010-8082-9466',
       'footer.domainLabel': '공식 도메인',
       'footer.rights': '© 2026 별별스튜디오 Byeolbyeol Studio.',
+      'footer.gaNote': '방문 통계 분석을 위해 Google 애널리틱스(GA4)를 사용하며, 개인을 식별하는 정보나 입력 데이터는 전송되지 않습니다.',
       'footer.navAria': '푸터 메뉴'
     },
 
@@ -288,6 +289,7 @@
       'footer.tel': '+82-10-8082-9466',
       'footer.domainLabel': 'Official domain',
       'footer.rights': '© 2026 Byeolbyeol Studio.',
+      'footer.gaNote': 'We use Google Analytics (GA4) to understand aggregate visits. No personally identifiable information or reading inputs are sent.',
       'footer.navAria': 'Footer menu'
     }
   };

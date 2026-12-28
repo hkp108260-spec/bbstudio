@@ -6,7 +6,11 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="google-site-verification" content="pCWcVlsLGEE11OZWd6eAkgitbf8ctCQJWejQFhwE3EY" />
   <meta name="naver-site-verification" content="3f8ec81f12094b6994672b96d1eb92eba70bad7e" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'" />
+  <!-- 🛡️ CSP · Google Analytics 4 (GA4 · G-R2QB28SVJ1 · 2026-12-28): googletagmanager 스크립트와 google-analytics 수집만 최소 허용(인라인 스크립트 불가 → ga-init.js 로컬 파일로 초기화 · 광고/개인식별 정보 전송 없음) -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'" />
+  <!-- Google tag (gtag.js) — GA4 G-R2QB28SVJ1 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R2QB28SVJ1"></script>
+  <script src="ga-init.js"></script>
   <title>별별스튜디오 | 사주·타로·손금을 만드는 디지털 콘텐츠 스튜디오</title>
   <meta name="description" content="별별스튜디오는 전통 명리학과 AI를 잇는 사주·타로·손금·고민상담 서비스를 만듭니다. 별별사주, 별별타로, 별별손금, 별별고민상담소." />
   <meta name="theme-color" content="#FAF8F4" />
@@ -569,6 +573,7 @@
         <a href="#roadmap" data-i18n="nav.roadmap">로드맵</a>
         <a href="#contact" data-i18n="nav.contact">문의</a>
       </nav>
+      <p class="footer-ga" data-i18n="footer.gaNote">방문 통계 분석을 위해 Google 애널리틱스(GA4)를 사용하며, 개인을 식별하는 정보나 입력 데이터는 전송되지 않습니다.</p>
     </div>
   </footer>
 

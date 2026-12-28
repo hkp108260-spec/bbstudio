@@ -1,6 +1,6 @@
 # 별별스튜디오 공식 소개 홈페이지 (`bbstudio.kr`)
 
-별별스튜디오(Byeolbyeol Studio)의 공식 브랜드 소개 사이트입니다. **순수 정적 HTML/CSS/JS**로만 만들었고, 외부 CDN·폰트·트래커·API 요청이 0건입니다.
+별별스튜디오(Byeolbyeol Studio)의 공식 브랜드 소개 사이트입니다. **순수 정적 HTML/CSS/JS**로만 만들었고, 외부 CDN·폰트·API 요청은 0건입니다. 방문 통계 분석용 **Google Analytics 4(GA4 · `G-R2QB28SVJ1`)** 만 `ga-init.js`·`gtag.js`로 불러옵니다(개인식별 정보·입력값 전송 없음 · 2026-12-28).
 
 - 공식 도메인: `bbstudio.kr` (`CNAME`)
 - 대표자: 박희경
@@ -15,6 +15,7 @@
 | `index.html` | 랜딩 페이지 본문. CSP·referrer·OG 메타, SVG 파비콘(data URI), 인라인 SVG 워드마크/일러스트/아이콘 |
 | `styles.css` | 웜 아이보리(`#FAF8F4`) · 미드나잇 네이비(`#171C28`) · 샴페인 골드(`#C49A45`) 디자인 시스템, 반응형, `가+ 큰 글씨` 모드 |
 | `app.js` | 한국어/English 전환(사전 내장), `가+ 큰 글씨` 토글, 메일 주소 복사 + 토스트. `localStorage` 저장 |
+| `ga-init.js` | Google Analytics 4(GA4 · `G-R2QB28SVJ1`) 초기화 — CSP가 인라인 스크립트를 막아 로컬 파일로 분리. `gtag.js` 로더는 `index.html` `<head>` |
 | `CNAME` | GitHub Pages 커스텀 도메인 `bbstudio.kr` |
 | `robots.txt` | 전체 허용 + `sitemap.xml` 위치 · `index.html`에 Google 소유확인 메타태그 (2026-12-27 검색 등록) |
 | `sitemap.xml` | `https://bbstudio.kr/` 등록 (`lastmod` 2026-12-26) |
@@ -65,12 +66,12 @@ python3 -m http.server 8080
 `index.html`의 CSP(`<meta http-equiv="Content-Security-Policy">`):
 
 ```
-default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'
+default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'
 ```
 
-- 외부 스크립트·스타일·폰트·이미지·analytics 0건. 시스템 폰트 스택만 사용합니다.
-- 인라인 `<script>`와 `onclick` 등 인라인 이벤트 핸들러 0건. 모든 동작은 `app.js`의 `addEventListener`입니다.
-- `connect-src 'none'` — 페이지에서 네트워크 요청을 전혀 하지 않습니다. (외부로 나가는 링크는 사용자가 직접 누를 때만 열리는 `target="_blank" rel="noopener noreferrer"` 앵커 2개뿐입니다: `bbsaju.com`, `tarot.bbsaju.com`.)
+- 외부 리소스는 Google Analytics 4(`G-R2QB28SVJ1`)의 `https://www.googletagmanager.com/gtag/js` 1개뿐이며, 스타일·폰트·이미지는 전부 같은 출처(파비콘은 data URI)입니다. 시스템 폰트 스택만 사용합니다.
+- 인라인 `<script>`와 `onclick` 등 인라인 이벤트 핸들러 0건. 모든 동작은 `app.js`의 `addEventListener`이고, GA4 초기화도 CSP 때문에 로컬 `ga-init.js`로 분리했습니다.
+- `connect-src`는 GA4 수집 도메인(`*.google-analytics.com` · `*.analytics.google.com` · `*.googletagmanager.com`)만 허용합니다 — 그 밖의 네트워크 요청은 없습니다. (외부로 나가는 링크는 사용자가 직접 누를 때만 열리는 `target="_blank" rel="noopener noreferrer"` 앵커입니다: `bbsaju.com`, `tarot.bbsaju.com`, `songeum.bbsaju.com`.)
 - `<meta name="referrer" content="strict-origin-when-cross-origin">`
 - 파비콘도 외부 파일 요청이 없는 SVG data URI입니다.
 
