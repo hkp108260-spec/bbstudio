@@ -144,6 +144,8 @@
       'footer.addrLabel': '사업장 주소',
       'footer.addr': '인천광역시 연수구 앵고개로 262, 801호/802호(동춘동, 동경프라자)',
       'footer.mailLabel': '문의 메일',
+      'footer.telLabel': '고객센터',
+      'footer.tel': '010-8082-9466',
       'footer.domainLabel': '공식 도메인',
       'footer.rights': '© 2026 별별스튜디오 Byeolbyeol Studio.',
       'footer.navAria': '푸터 메뉴'
@@ -282,6 +284,8 @@
       'footer.addrLabel': 'Business address',
       'footer.addr': '801/802, Donggyeong Plaza, 262 Aenggogae-ro, Yeonsu-gu, Incheon, Republic of Korea',
       'footer.mailLabel': 'Contact',
+      'footer.telLabel': 'Customer center',
+      'footer.tel': '+82-10-8082-9466',
       'footer.domainLabel': 'Official domain',
       'footer.rights': '© 2026 Byeolbyeol Studio.',
       'footer.navAria': 'Footer menu'
@@ -336,6 +340,9 @@
       var key = textNodes[i].getAttribute('data-i18n');
       if (has(d, key)) textNodes[i].textContent = d[key];
     }
+
+    var phoneLink = $('footerPhone');
+    if (phoneLink) phoneLink.setAttribute('href', lang === 'en' ? 'tel:+821080829466' : 'tel:010-8082-9466');
 
     var ariaNodes = document.querySelectorAll('[data-i18n-aria-label]');
     for (var j = 0; j < ariaNodes.length; j++) {
