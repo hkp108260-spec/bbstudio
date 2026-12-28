@@ -38,23 +38,17 @@ python3 -m http.server 8080
 3. **핵심 가치(VALUES)** — 가볍고 투명한 가격 / 안심 보안·프라이버시 / 글로벌 확장
 4. **로드맵(ROADMAP)** — 타임라인 3줄: 2026년 12월 서비스 공개 테스트 → 2027년 1월 정식 오픈 목표 → 글로벌 버전 순차 확대
 5. **문의(CONTACT)** — `help.bbstudio@gmail.com` · `주소 복사` 버튼(토스트) · `mailto:` 링크
-6. **푸터** — 상호·대표자·사업자등록번호·통신판매업 신고번호·문의 메일·공식 도메인
+6. **푸터** — 상호·대표자·사업자등록번호·통신판매업 신고번호·사업장 주소·문의 메일·공식 도메인
 
-## 2026-12-28 사업자등록증 발급 후 수정할 곳
+## 2026-12-28 사업자정보 반영 현황
 
-`index.html`에서 `발급 후 기재 예정` 문자열을 검색하면 정확히 2곳이 나옵니다. 두 `<dd>` 모두 숫자만 바꾸면 되고, 영어 모드 문구는 `app.js`의 `footer.tbd`(현재 `To be updated after issuance`)를 함께 고치면 됩니다.
-
-| 위치 | 필드 | 현재 값 |
+| 위치 | 필드 | 값 |
 | --- | --- | --- |
-| 푸터 `data-biz-field="bizReg"` | 사업자등록번호 | `발급 후 기재 예정` |
-| 푸터 `data-biz-field="salesReg"` | 통신판매업 신고번호 | `발급 후 기재 예정` |
+| 푸터 `data-biz-field="bizReg"` | 사업자등록번호 | `882-25-02271` |
+| 푸터 `data-biz-field="salesReg"` | 통신판매업 신고번호 | `발급 후 기재 예정` (통신판매업 신고 후 `footer.tbd` 대신 숫자로 교체) |
+| 푸터 `footer.addr` | 사업장 주소 | KO `인천광역시 연수구 앵고개로 262, 801호/802호(동춘동, 동경프라자)` · EN `801/802, Donggyeong Plaza, 262 Aenggogae-ro, Yeonsu-gu, Incheon, Republic of Korea` |
 
-```html
-<dd class="placeholder" data-biz-field="bizReg">123-45-67890</dd>
-<dd class="placeholder" data-biz-field="salesReg">2026-인천연수-0000</dd>
-```
-
-번호를 넣으면 `placeholder` 클래스(흐린 색)는 떼는 것이 좋습니다. 지어낸 번호는 절대 넣지 않습니다.
+사업자등록번호는 언어와 관계없는 숫자라 `data-i18n` 속성을 두지 않았고 `placeholder` 클래스도 뗐습니다. 통신판매업 신고번호만 `data-i18n="footer.tbd"`로 남아 있습니다. 지어낸 번호는 절대 넣지 않습니다.
 
 ## 기능 메모
 
