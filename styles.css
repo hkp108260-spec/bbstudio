@@ -618,7 +618,7 @@ svg {
 
 .brand-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(16px, 2.2vw, 24px);
 }
 
@@ -675,14 +675,6 @@ svg {
   --tile-b: #CFE3F0;
   --accent-a: #2F9C8E;
   --accent-b: #79B8A9;
-}
-
-.brand-counsel {
-  --accent: #8A4B6B;
-  --tile-a: #F7DEE8;
-  --tile-b: #F0E1F7;
-  --accent-a: #C8739A;
-  --accent-b: #9B78C9;
 }
 
 .brand-top {
@@ -764,15 +756,19 @@ svg {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 10px 12px;
+  gap: 10px 10px;
   margin-top: auto;
   padding-top: 16px;
   border-top: 1px dashed var(--line-strong);
 }
 
+.brand-foot .btn-card {
+  margin-left: auto;
+}
+
 .brand-url {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: var(--muted);
   letter-spacing: 0.01em;
   overflow-wrap: anywhere;
@@ -1268,9 +1264,41 @@ html.large-text .brand-grid {
   gap: 18px;
 }
 
+/* Two cards on the first row and the third centered below (tablet / small laptop). */
+@media (min-width: 721px) and (max-width: 1120px) {
+  .brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brand-card:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - clamp(16px, 2.2vw, 24px) / 2);
+  }
+}
+
+/* Larger text on desktop: two cards on the first row, third centered below. */
+@media (min-width: 1025px) {
+  html.large-text .brand-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  html.large-text .brand-card:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 9px);
+  }
+}
+
 @media (max-width: 1024px) {
   html.large-text .brand-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  html.large-text .brand-card:last-child {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
   }
 }
 

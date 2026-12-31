@@ -13,7 +13,7 @@
   var DICT = {
     ko: {
       'meta.title': '별별스튜디오 | 사주·타로·손금을 만드는 디지털 콘텐츠 스튜디오',
-      'meta.desc': '별별스튜디오는 전통 명리학과 AI를 잇는 사주·타로·손금·고민상담 서비스를 만듭니다. 별별사주, 별별타로, 별별손금, 별별고민상담소.',
+      'meta.desc': '별별스튜디오는 전통 명리학과 AI를 잇는 사주·타로·손금 서비스를 만듭니다. 별별사주, 별별타로, 별별손금.',
 
       'a11y.skip': '본문 바로가기',
       'a11y.brandHome': '별별스튜디오 홈',
@@ -36,7 +36,7 @@
       'hero.chipTitle': '별별사주 · 별별타로',
       'hero.chipSub': '지금 미리보기로 만나보세요',
 
-      'facts.v1': '4',
+      'facts.v1': '3',
       'facts.l1': '브랜드 라인',
       'facts.v2': '4개 언어',
       'facts.l2': '한·영·일·중 지원',
@@ -46,12 +46,10 @@
       'facts.l4': '손금 사진 분석 후 바로 삭제',
 
       'brands.eyebrow': 'BRANDS · 브랜드',
-      'brands.title': '네 가지 별, 하나의 스튜디오',
-      'brands.sub': '각자의 자리에서 오늘을 읽는 네 가지 서비스. 지금 만나볼 수 있는 것부터 차례로 준비하고 있습니다.',
+      'brands.title': '세 가지 별, 하나의 스튜디오',
+      'brands.sub': '각자의 자리에서 오늘을 읽는 세 가지 서비스. 별별사주·별별타로·별별손금을 지금 만나볼 수 있습니다.',
 
       'b.open': '바로 가기',
-      'b.soonUrl': '오픈 때 주소를 공개해요',
-      'b.soonBtn': '오픈 준비 중',
 
       'b.saju.name': '별별사주',
       'b.saju.desc': '전통 명리학 기반 AI 사주·궁합·신년운세. 오늘의 운세부터 펫궁합까지 한곳에서.',
@@ -75,12 +73,6 @@
       'b.palm.t2': '사진 저장 안 함',
       'b.palm.t3': '결과 카드',
       'b.palm.openAria': '별별손금 열기 (새 창)',
-
-      'b.counsel.name': '별별고민상담소',
-      'b.counsel.desc': '위로·휴식, 대화형 상담, 심층 리포트 — 마음을 내려놓는 이야기 공간.',
-      'b.counsel.t1': '위로·휴식',
-      'b.counsel.t2': '대화형 상담',
-      'b.counsel.t3': '심층 리포트',
 
       'values.eyebrow': 'VALUES · 핵심 가치',
       'values.title': '우리가 지키는 세 가지',
@@ -154,7 +146,7 @@
 
     en: {
       'meta.title': 'Byeolbyeol Studio | Saju, Tarot & Palm Reading Services',
-      'meta.desc': 'Byeolbyeol Studio is a digital content studio crafting Saju, tarot, palm reading, and counseling services — warm, private, and open to the world.',
+      'meta.desc': 'Byeolbyeol Studio is a digital content studio crafting Saju, tarot, and palm reading services — warm, private, and open to the world.',
 
       'a11y.skip': 'Skip to content',
       'a11y.brandHome': 'Byeolbyeol Studio home',
@@ -177,7 +169,7 @@
       'hero.chipTitle': 'Byeolbyeol Saju · Tarot',
       'hero.chipSub': 'Open now in preview',
 
-      'facts.v1': '4',
+      'facts.v1': '3',
       'facts.l1': 'Brand lines',
       'facts.v2': '4 languages',
       'facts.l2': 'KO · EN · JA · ZH',
@@ -187,12 +179,10 @@
       'facts.l4': 'Palm photos deleted after reading',
 
       'brands.eyebrow': 'BRANDS',
-      'brands.title': 'Four stars, one studio',
-      'brands.sub': 'Four services, each reading the day from its own place — three are open now, and the last one is on its way.',
+      'brands.title': 'Three stars, one studio',
+      'brands.sub': 'Three services, each reading the day from its own place — all three are open now in preview.',
 
       'b.open': 'Visit site',
-      'b.soonUrl': 'Address shared at launch',
-      'b.soonBtn': 'Coming soon',
 
       'b.saju.name': 'Byeolbyeol Saju',
       'b.saju.desc': 'AI Saju, compatibility, and new-year readings rooted in traditional myeongri learning — from today’s fortune to pet compatibility, all in one place.',
@@ -216,12 +206,6 @@
       'b.palm.t2': 'No photos stored',
       'b.palm.t3': 'Share cards',
       'b.palm.openAria': 'Open Byeolbyeol Palm (new tab)',
-
-      'b.counsel.name': 'Byeolbyeol Counseling',
-      'b.counsel.desc': 'Comfort and rest, conversational counseling, and in-depth reports — a quiet place to set your mind down.',
-      'b.counsel.t1': 'Comfort & rest',
-      'b.counsel.t2': 'Conversational care',
-      'b.counsel.t3': 'In-depth report',
 
       'values.eyebrow': 'VALUES',
       'values.title': 'Three things we hold to',
