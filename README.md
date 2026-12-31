@@ -14,7 +14,7 @@
 | --- | --- |
 | `index.html` | 랜딩 페이지 본문. CSP·referrer·OG 메타, SVG 파비콘(data URI), 인라인 SVG 워드마크/일러스트/아이콘 |
 | `styles.css` | 웜 아이보리(`#FAF8F4`) · 미드나잇 네이비(`#171C28`) · 샴페인 골드(`#C49A45`) 디자인 시스템, 반응형, `가+ 큰 글씨` 모드 |
-| `app.js` | 한국어/English 전환(사전 내장), `가+ 큰 글씨` 토글, 메일 주소 복사 + 토스트. `localStorage` 저장 |
+| `app.js` | 한국어/English 전환(사전 내장 · 부팅 언어 자동 감지), `가+ 큰 글씨` 토글, 메일 주소 복사 + 토스트. `localStorage` 저장 |
 | `ga-init.js` | Google Analytics 4(GA4 · `G-R2QB28SVJ1`) 초기화 — CSP가 인라인 스크립트를 막아 로컬 파일로 분리. `gtag.js` 로더는 `index.html` `<head>` |
 | `CNAME` | GitHub Pages 커스텀 도메인 `bbstudio.kr` |
 | `robots.txt` | 전체 허용 + `sitemap.xml` 위치 · `index.html`에 Google 소유확인 메타태그 (2026-12-27 검색 등록) |
@@ -55,6 +55,8 @@ python3 -m http.server 8080
 ## 기능 메모
 
 - **언어 전환**: 헤더의 `EN` / `한국어` 버튼. `html[lang]`, `<title>`, description, OG/twitter 메타, 모든 `[data-i18n]` 텍스트, `[data-i18n-aria-label]` 접근성 라벨을 함께 바꿉니다. 저장 키: `localStorage['bbstudio_lang']` (`ko` | `en`).
+- **부팅 언어 자동 감지**: ① URL `?lang=ko|en` (적용 후 `localStorage`에 저장) → ② `localStorage['bbstudio_lang']` → ③ `navigator.languages` / `navigator.language` (첫 방문 시 `ko*`면 `ko`, 그 외 모든 언어는 `en`).
+- **앱 링크 언어 전환**: 영어 모드에서 3개 앱 카드 링크가 자동으로 `/en/`(`bbsaju.com/en/` · `tarot.bbsaju.com/en/` · `songeum.bbsaju.com/en/`)으로 바뀌고, 한국어 모드에서는 루트(`/`)로 돌아갑니다(`[data-app-link]`).
 - **큰 글씨**: 헤더의 `가+ 큰 글씨` 버튼(`aria-pressed`). `html.large-text`에서 루트 글자 크기를 16px → 19.5px(약 1.22배)로 올립니다. 저장 키: `localStorage['bbstudio_large_text']` (`1` | `0`).
 - **메일 주소 복사**: `#copyEmailBtn` → `navigator.clipboard.writeText('help.bbstudio@gmail.com')`, 실패 시 `execCommand('copy')` 폴백 → 하단 토스트(`#toast`, `role="status"`) 2.6초 표시.
 - **모션 최소화**: `prefers-reduced-motion`에서 스크롤·전환 애니메이션을 끕니다.

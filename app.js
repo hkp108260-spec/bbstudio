@@ -278,11 +278,66 @@
     }
   };
 
-  var lang = 'ko';
+  /* 🌐 앱 링크 — 영어 모드에서는 3개 앱 모두 /en/ 으로 자동 전환 */
+  var APP_LINKS = {
+    ko: {
+      saju: 'https://bbsaju.com/',
+      tarot: 'https://tarot.bbsaju.com/',
+      palm: 'https://songeum.bbsaju.com/'
+    },
+    en: {
+      saju: 'https://bbsaju.com/en/',
+      tarot: 'https://tarot.bbsaju.com/en/',
+      palm: 'https://songeum.bbsaju.com/en/'
+    }
+  };
+
+  /* 🌐 부팅 언어 우선순위: ① URL ?lang= ② 저장된 선택(localStorage) ③ 브라우저 언어(첫 방문, ko* → ko · 그 외 전부 → en) */
+  function normalizeLang(v) {
+    var s = String(v == null ? '' : v).trim().toLowerCase().replace(/_/g, '-');
+    if (!s) return '';
+    var base = s.split('-')[0];
+    if (base === 'ko') return 'ko';
+    if (base === 'en') return 'en';
+    return '';
+  }
+
+  function detectBrowserLang() {
+    var list = [];
+    try {
+      if (navigator && Array.isArray(navigator.languages) && navigator.languages.length) list = navigator.languages.slice();
+      else if (navigator && navigator.language) list = [navigator.language];
+    } catch (e) {
+      /* ignore */
+    }
+    if (!list.length) return 'ko';
+    var primary = String(list[0] || '').trim().toLowerCase().split(/[-_]/)[0];
+    return primary === 'ko' ? 'ko' : 'en';
+  }
+
+  function resolveBootLang() {
+    var urlLang = '';
+    try {
+      urlLang = normalizeLang(new URLSearchParams(window.location.search).get('lang'));
+    } catch (e) {
+      /* ignore */
+    }
+    if (urlLang) return { lang: urlLang, persist: true };
+    var saved = '';
+    try {
+      saved = normalizeLang(localStorage.getItem(KEY_LANG));
+    } catch (e) {
+      /* ignore */
+    }
+    if (saved) return { lang: saved, persist: false };
+    return { lang: detectBrowserLang(), persist: false };
+  }
+
+  var boot = resolveBootLang();
+  var lang = boot.lang;
   var big = false;
 
   try {
-    if (localStorage.getItem(KEY_LANG) === 'en') lang = 'en';
     big = localStorage.getItem(KEY_BIG) === '1';
   } catch (e) {
     /* storage unavailable: keep defaults */
@@ -320,6 +375,14 @@
     setMeta('property', 'og:title', d['meta.title']);
     setMeta('property', 'og:description', d['meta.desc']);
     setMeta('property', 'og:locale', lang === 'en' ? 'en_US' : 'ko_KR');
+    setMeta('property', 'og:locale:alternate', lang === 'en' ? 'ko_KR' : 'en_US');
+
+    var appLinks = APP_LINKS[lang] || APP_LINKS.ko;
+    var linkNodes = document.querySelectorAll('[data-app-link]');
+    for (var k = 0; k < linkNodes.length; k++) {
+      var appKey = linkNodes[k].getAttribute('data-app-link');
+      if (has(appLinks, appKey)) linkNodes[k].setAttribute('href', appLinks[appKey]);
+    }
 
     var textNodes = document.querySelectorAll('[data-i18n]');
     for (var i = 0; i < textNodes.length; i++) {
@@ -453,7 +516,7 @@
     }
 
     applyBig(big, false);
-    applyLang(lang, false);
+    applyLang(lang, boot.persist);
   }
 
   if (document.readyState === 'loading') {
