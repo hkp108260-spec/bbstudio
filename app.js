@@ -173,7 +173,7 @@
       'facts.l1': 'Brand lines',
       'facts.v2': '4 languages',
       'facts.l2': 'KO · EN · JA · ZH',
-      'facts.v3': '₩990~',
+      'facts.v3': '$0.99~',
       'facts.l3': 'Fair, transparent pricing',
       'facts.v4': 'Not stored',
       'facts.l4': 'Palm photos deleted after reading',
@@ -212,8 +212,8 @@
       'values.sub': 'We believe good fortune content should stay light in price, strict in privacy, and open to the world.',
 
       'v1.title': 'Fair, transparent pricing',
-      'v1.desc': 'From just ₩990. A Larger text mode is built in, so anyone can read comfortably.',
-      'v1.c1': 'From ₩990',
+      'v1.desc': 'From just $0.99. A Larger text mode is built in, so anyone can read comfortably.',
+      'v1.c1': 'From $0.99',
       'v1.c2': 'Larger text mode',
 
       'v2.title': 'Privacy you can trust',
